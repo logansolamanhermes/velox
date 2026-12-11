@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img">
+<rect width="1600" height="500" fill="#F5F5F4"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#84CC16">FIG 02.1 — PRIMARY HORIZONTAL LOCKUP</text>
+<rect x="64" y="86" width="1472" height="330" fill="none" stroke="#D6D3D0" stroke-width="0.75"/>
+<circle cx="330" cy="250" r="75" fill="none" stroke="#171717" stroke-width="7.5" stroke-dasharray="18 11"/><circle cx="330" cy="250" r="18" fill="#84CC16"/>
+<text x="420" y="300" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="150" letter-spacing="-4" fill="#171717" text-anchor="start" font-weight="800">VELOX</text>
+<text x="942" y="200" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="40" fill="#171717">®</text>
+<line x1="330" y1="350" x2="420" y2="350" stroke="#84CC16" stroke-width="2"/><line x1="330" y1="344" x2="330" y2="356" stroke="#84CC16" stroke-width="2"/><line x1="420" y1="344" x2="420" y2="356" stroke="#84CC16" stroke-width="2"/><text x="375" y="374" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#84CC16" text-anchor="middle" font-weight="400">0.5X</text>
+<text x="64" y="478" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#4A4A48" text-anchor="start" font-weight="400">PORTAL 0.5X LEFT OF WORDMARK · OPTICALLY CENTRED TO CAP-CENTRE · MIN. 16 PX / 6 MM</text>
+</svg>

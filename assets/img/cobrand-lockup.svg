@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600" role="img">
+<rect width="1600" height="600" fill="#F5F5F4"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#84CC16">FIG 09.1 — CO-BRAND LOCKUP</text>
+<circle cx="300" cy="300" r="65" fill="none" stroke="#171717" stroke-width="6.5" stroke-dasharray="16 9"/><circle cx="300" cy="300" r="16" fill="#84CC16"/>
+<text x="380" y="340" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="110" letter-spacing="-3" fill="#171717" text-anchor="start" font-weight="800">VELOX</text>
+<rect x="798" y="180" width="4" height="240" fill="#84CC16"/>
+<rect x="878" y="220" width="420" height="160" fill="none" stroke="#4A4A48" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="1088" y="290" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="20" letter-spacing="1.5" fill="#4A4A48" text-anchor="middle" font-weight="400">PARTNER</text>
+<text x="1088" y="320" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#4A4A48" text-anchor="middle" font-weight="400">LOCKUP HERE</text>
+<text x="64" y="540" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#4A4A48" text-anchor="start" font-weight="400">CO-BRAND · DIVIDER FULL CAP-HEIGHT · PARTNER NEVER ABOVE THE PORTAL</text>
+</svg>

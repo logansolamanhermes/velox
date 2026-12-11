@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#F5F5F4"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#84CC16">FIG 07.1 — INDEX GLIDE · STORYBOARD</text>
+<polygon points="78,100 412,100 398,520 64,520" fill="#FFFFFF" stroke="#171717" stroke-width="1.5"/><rect x="64" y="100" width="10" height="420" fill="#84CC16" transform="skewX(-8) translate(-14 0)"/>
+<line x1="104" y1="180" x2="372" y2="180" stroke="#84CC16" stroke-width="3"/>
+<text x="238" y="300" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="26" letter-spacing="4" fill="#171717" text-anchor="middle">FEATHERWEIGHT.</text>
+<text x="84" y="480" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#171717" text-anchor="start" font-weight="400">FRAME 1 · ENTER</text>
+<polygon points="458,100 792,100 778,520 444,520" fill="#FFFFFF" stroke="#171717" stroke-width="1.5"/><rect x="444" y="100" width="10" height="420" fill="#84CC16" transform="skewX(-8) translate(-14 0)"/>
+<line x1="484" y1="240" x2="752" y2="240" stroke="#84CC16" stroke-width="3"/>
+<text x="618" y="320" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="26" letter-spacing="4" fill="#171717" text-anchor="middle">FEATHERWEIGHT.</text>
+<text x="464" y="480" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#171717" text-anchor="start" font-weight="400">FRAME 2 · HOLD</text>
+<polygon points="838,100 1172,100 1158,520 824,520" fill="#FFFFFF" stroke="#171717" stroke-width="1.5"/><rect x="824" y="100" width="10" height="420" fill="#84CC16" transform="skewX(-8) translate(-14 0)"/>
+<line x1="864" y1="300" x2="1132" y2="300" stroke="#84CC16" stroke-width="3"/>
+<text x="998" y="340" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="26" letter-spacing="4" fill="#171717" text-anchor="middle">FEATHERWEIGHT.</text>
+<text x="844" y="480" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#171717" text-anchor="start" font-weight="400">FRAME 3 · GLIDE</text>
+<polygon points="1218,100 1552,100 1538,520 1204,520" fill="#FFFFFF" stroke="#171717" stroke-width="1.5"/><rect x="1204" y="100" width="10" height="420" fill="#84CC16" transform="skewX(-8) translate(-14 0)"/>
+<line x1="1244" y1="360" x2="1512" y2="360" stroke="#84CC16" stroke-width="3"/>
+<text x="1378" y="360" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="26" letter-spacing="4" fill="#171717" text-anchor="middle">FEATHERWEIGHT.</text>
+<text x="1224" y="480" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#171717" text-anchor="start" font-weight="400">FRAME 4 · SEAL</text>
+<text x="64" y="640" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#4A4A48" text-anchor="start" font-weight="400">INDEX GLIDE · FOUR BEATS · TICK TRAVELS LEFT TO RIGHT, MANTRA HOLDS CENTRE</text>
+</svg>

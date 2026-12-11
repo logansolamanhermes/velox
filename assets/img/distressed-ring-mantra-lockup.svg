@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img">
+<rect width="1600" height="420" fill="#F5F5F4"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#84CC16">FIG 02.2 — MANTRA LOCKUP</text>
+<circle cx="300" cy="210" r="55" fill="none" stroke="#171717" stroke-width="5.5" stroke-dasharray="13 8"/><circle cx="300" cy="210" r="13" fill="#84CC16"/>
+<text x="360" y="250" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="110" letter-spacing="-3" fill="#171717" text-anchor="start" font-weight="800">VELOX</text>
+<rect x="778" y="150" width="4" height="110" fill="#84CC16"/>
+<text x="818" y="235" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="46" letter-spacing="6" fill="#171717">FEATHERWEIGHT.</text>
+<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#4A4A48" text-anchor="start" font-weight="400">DIVIDER FULL CAP-HEIGHT · 0.5X OFFSET · TERMINAL FULL STOP MANDATORY</text>
+</svg>
